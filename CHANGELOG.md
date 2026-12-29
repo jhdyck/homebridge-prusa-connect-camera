@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.1
+
+- Restore the Homebridge verification, npm version, total downloads and license badges in the README.
+- Restore the PayPal donation link for the Homebridge UI.
+
 ## 1.3.0
 
 - Adopt the Prusa Camera Service registration and snapshot APIs, replacing the obsolete upload host.
