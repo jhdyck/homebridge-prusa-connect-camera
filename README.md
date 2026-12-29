@@ -1,12 +1,19 @@
 # Homebridge Prusa Connect Camera
 
+[![verified-by-homebridge](https://badgen.net/badge/homebridge/verified/purple)](https://github.com/homebridge/homebridge/wiki/Verified-Plugins)
+[![npm version](https://img.shields.io/npm/v/homebridge-prusa-connect-camera.svg?style=flat-square)](https://www.npmjs.com/package/homebridge-prusa-connect-camera)
+[![Total npm downloads](https://img.shields.io/npm/dt/homebridge-prusa-connect-camera.svg)](https://www.npmjs.com/package/homebridge-prusa-connect-camera)
+[![License](https://img.shields.io/npm/l/homebridge-prusa-connect-camera.svg?style=flat-square)](https://github.com/jhdyck/homebridge-prusa-connect-camera/blob/main/LICENSE)
+
 Upload JPEG snapshots from an FFmpeg-compatible camera to Prusa Connect using the [Prusa Camera Service](https://camera-service.prusa3d.com/docs/).
 
 Optional MJPEG rebroadcasting shares one camera capture process with other local camera consumers. This plugin uploads still images; it does not create a HomeKit camera accessory.
 
-## Stable release: 1.3.0
+## Stable release 1.3.1
 
-The Camera Service migration and JPEG compatibility fix are available through normal Homebridge plugin updates. Update from the Plugins page and restart Homebridge or the plugin’s child bridge. Keep your existing camera token, fingerprint and input settings. Beta.2 users can update to stable 1.3.0 without changing configuration.
+This patch restores the README badges and the PayPal donation link in Homebridge. Camera behavior and settings are unchanged from 1.3.0.
+
+The Camera Service migration and JPEG compatibility fix are available through normal Homebridge plugin updates. Update from the Plugins page and restart Homebridge or the plugin’s child bridge. Keep your existing camera token, fingerprint and input settings. Beta.2 users can update to stable 1.3.1 without changing configuration.
 
 Camera capture, registration, recurring uploads and visible Prusa Connect images were confirmed on a physical camera during beta testing. Automated checks run on Linux with Node.js 22 and 24; other hardware still depends on compatible FFmpeg and camera drivers.
 
