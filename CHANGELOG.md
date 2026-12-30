@@ -1,9 +1,5 @@
 # Changelog
 
-## 1.3.2
-
-- Remove the stable release announcement from the README. Camera behavior and settings are unchanged.
-
 ## 1.3.1
 
 - Restore the Homebridge verification, npm version, total downloads and license badges in the README.
