@@ -9,14 +9,6 @@ Upload JPEG snapshots from an FFmpeg-compatible camera to Prusa Connect using th
 
 Optional MJPEG rebroadcasting shares one camera capture process with other local camera consumers. This plugin uploads still images; it does not create a HomeKit camera accessory.
 
-## Stable release 1.3.1
-
-This patch restores the README badges and the PayPal donation link in Homebridge. Camera behavior and settings are unchanged from 1.3.0.
-
-The Camera Service migration and JPEG compatibility fix are available through normal Homebridge plugin updates. Update from the Plugins page and restart Homebridge or the plugin’s child bridge. Keep your existing camera token, fingerprint and input settings. Beta.2 users can update to stable 1.3.1 without changing configuration.
-
-Camera capture, registration, recurring uploads and visible Prusa Connect images were confirmed on a physical camera during beta testing. Automated checks run on Linux with Node.js 22 and 24; other hardware still depends on compatible FFmpeg and camera drivers.
-
 ## Upgrade from 1.2.2
 
 Keep your existing `token`, `fingerprint`, and `videoSource`. Version 1.3.0 uses `/v1/camera-info` and `/v1/snapshot` on `camera-service.prusa3d.com`, replacing the old webcam upload host. No legacy endpoint fallback is used.
